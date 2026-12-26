@@ -1,3 +1,6 @@
+Jayden Baidoo | 22433427
+https://github.com/jayde2557/dcit201-assignment1-java-22433427
+
 Explain why the class has no setBalance() and no getPin(), and what could go wrong if balance were public: 
 The class does not have a setBalance() method because the balance should only be changed through approved transactions such as deposits, withdrawals, and transfers. This prevents users from changing their wallet balance directly and bypassing the transaction rules.
 

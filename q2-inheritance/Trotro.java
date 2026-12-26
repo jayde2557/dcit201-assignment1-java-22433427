@@ -1,5 +1,4 @@
-package q2-inheritance;
-
+//Jayden Baidoo | 22433427, Q2 - Inheritance
 public class Trotro extends Vehicle {
     private final String route;
 
@@ -9,9 +8,16 @@ public class Trotro extends Vehicle {
     }
 
     @Override
-    public void getDetails() {
-        super.getDetails();
-        System.out.println("Route: " + route);
+    public double calculateFare(double km) {
+        if (km < 0) {
+            throw new IllegalArgumentException("Distance cannot be negative.");
+        }
+        return baseFare + (0.80 * km);
     }
-    
+
+    @Override
+    public String getDetails() {
+        return super.getDetails() + " | Route: " + route;
+    }
+
 }

@@ -1,10 +1,9 @@
-package q2-inheritance;
-
+//Jayden Baidoo | 22433427, Q2 - Inheritance
 public class Vehicle {
     private final String registrationNumber;
     private final int capacity;
     protected double baseFare;
-    private final double RATE_PER_KM = 1.50;
+    private static final double RATE_PER_KM = 1.50;
 
     public Vehicle(String registrationNumber, int capacity, double baseFare) {
         this.registrationNumber = registrationNumber;
@@ -16,7 +15,7 @@ public class Vehicle {
         return registrationNumber;
     }
 
-    public double getCapacity() {
+    public int getCapacity() {
         return capacity;
     }
 
@@ -27,8 +26,8 @@ public class Vehicle {
         return baseFare + (RATE_PER_KM * km);
     }
 
-    public void getDetails() {
-        System.out.println("Reg: " + registrationNumber + "|" + "Capacity: " + capacity);
+    public String getDetails() {
+        return "Reg: " + registrationNumber + " | Capacity: " + capacity;
     }
 
 }

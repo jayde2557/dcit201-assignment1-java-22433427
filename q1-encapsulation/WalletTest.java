@@ -1,4 +1,4 @@
-
+//Jayden Baidoo | 22433427, Q1 - Encapsulation
 public class WalletTest {
 
     public static void main(String[] args) {

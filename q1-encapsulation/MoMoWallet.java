@@ -1,4 +1,4 @@
-
+//Jayden Baidoo | 22433427, Q1 - Encapsulation
 public class MoMoWallet {
 
     private String ownerName;
