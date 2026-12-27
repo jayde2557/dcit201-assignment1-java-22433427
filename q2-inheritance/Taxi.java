@@ -1,4 +1,3 @@
-
 //Jayden Baidoo | 22433427, Q2 - Inheritance
 public class Taxi extends Vehicle {
     private final boolean airConditioned;
@@ -23,4 +22,9 @@ public class Taxi extends Vehicle {
     public String getDetails() {
         return super.getDetails() + " | A/C: " + airConditioned;
     }
+
+    @Override
+    public String getRegistrationNumber() {
+        return "TAXI-123";
+     }
 }

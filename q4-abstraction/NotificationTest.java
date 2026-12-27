@@ -24,7 +24,7 @@ public class NotificationTest {
 
         service.add(new SmsNotification(
                 "0559876543",
-                "Yo Kelvin. Mum sent me your number. I need to talk to you about the project."));
+                "Yo Kelvin. Mum sent me your number. I need to talk to you about the fees. They sent a reminder that your tuition fees must be paid before the registration deadline."));
 
         double totalCost = service.sendAll();
 

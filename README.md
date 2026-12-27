@@ -44,13 +44,25 @@ Reg: GR-1234-24 | Capacity: 15 | Route: Accra-Kasoa
 Fare for 20 km: GHS 21.00
 
 Reg: GR-5678-25 | Capacity: 4 | A/C: true
-Fare for 20 km: GHS 41.00
+Fare for 20 km: GHS 40.80
 
 Reg: GT-2345-23 | Capacity: 45 | Company: STC
 Fare for 20 km: GHS 50.00
 
 Reg: GT-6789-24 | Capacity: 30 | Company: VIP Jeoun | Wi-Fi: true
 Fare for 20 km: GHS 120.00
+
+Response:
+    Vehicle
+    /   |    \
+    /   |     \
+Trotro   Taxi   IntercityBus
+                    |
+                    |
+                VipBus
+
+Taxi.java:27: error: getRegistrationNumber() in Taxi cannot override `getRegistrationNumber()` in Vehicle
+In java, a final method cannot be overridden by its subclasses. The `getRegistrationNumber()`' method in Vehicle is declared as final.
 
 QUESTION THREE
 Expected Output;
@@ -69,10 +81,11 @@ Employee Descriptions
 Ama Mensah is on a fixed amount.
 Kojo Asare worked 180.0 hours.
 Akosua Boateng made sales of GHS 20000.00.
+Kwame Owusu is on a fixed amount.
 
 Compile-time polymorphism is demonstrated through method overloading in the `Payroll` class. The `calculateBonus()` method has two versions: one accepts an Employee object and calculates a 10% bonus, while the other accepts an Employee object and a percentage.
 
-Runtime polymorphism is demonstrated through method overriding. The `HourlyEmployee`, `CommissionEmployee`, and `Intern` classes override the `getRole()` method. The hourly and commission classes also override `calculatePay()`.
+Runtime polymorphism is demonstrated through method overriding. The HourlyEmployee, `CommissionEmployee`, and `Intern` classes override the `getRole()` method. The hourly and commission classes also override `calculatePay()`.
 
 Although the array is declared as `Employee[]`, it contains objects of different subclasses. Java determines the actual object type at runtime and executes the appropriate overridden methods.
 
@@ -87,13 +100,13 @@ Channel: Push Notification | Recipient: tok_1234567890 | Message: You have a new
 Failed: Invalid recipient for SMS.
 Channel: SMS | Recipient: 0559876543 | Message: Yo Kelvin. Mum sent me your nu... | Cost: GHS 0.05
 
-Total Notification Cost: GHS 0.10
+Total Notification Cost: GHS 0.15
 SMS is scheduled for 2027-01-05 09:00 to 0241234567
 Email is scheduled for 2027-01-05 09:00 to jay@j.edu
 SMS is scheduled for 2027-01-05 09:00 to 0559876543
 
 Response:
-Notification is abstract; cannot be instantiated
+Error: Notification is abstract; cannot be instantiated
 
 
 The error occurs because Notification is an abstract class. Abstract classes cannot be used to create objects directly. They are designed to act as parent classes for other classes.
