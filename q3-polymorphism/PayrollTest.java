@@ -1,4 +1,3 @@
-
 //Jayden Baidoo | 22433427, Q3 - Polymorphism
 public class PayrollTest {
 

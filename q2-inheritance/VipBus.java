@@ -1,4 +1,3 @@
-
 //Jayden Baidoo | 22433427, Q2 - Inheritance
 public class VipBus extends IntercityBus {
     private final boolean hasWifi;
