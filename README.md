@@ -1,7 +1,7 @@
 Jayden Baidoo | 22433427
 https://github.com/jayde2557/dcit201-assignment1-java-22433427
 
-Explain why the class has no setBalance() and no getPin(), and what could go wrong if balance were public: 
+Question 1
 The class does not have a setBalance() method because the balance should only be changed through approved transactions such as deposits, withdrawals, and transfers. This prevents users from changing their wallet balance directly and bypassing the transaction rules.
 
 There is no getPin() method because the PIN is private and confidential. Allowing other parts of the program to retrieve it could expose the user's security information.
@@ -47,3 +47,41 @@ Runtime polymorphism is demonstrated through method overriding. The `HourlyEmplo
 Although the array is declared as `Employee[]`, it contains objects of different subclasses. Java determines the actual object type at runtime and executes the appropriate overridden methods.
 
 The `toString()` method calls `getRole()` and `calculatePay()`, allowing each employee to display their correct role and salary.
+
+Question 4
+Expected Output:
+
+Channel: SMS | Recipient: 0241234567 | Message: Payment of 3300 received from ... | Cost: GHS 0.05
+Channel: Email | Recipient: jay@j.edu | Message: Your registration has been suc... | Cost: GHS 0.00
+Channel: Push Notification | Recipient: tok_1234567890 | Message: You have a new notification fr... | Cost: GHS 0.00
+Failed: Invalid recipient for SMS.
+Channel: SMS | Recipient: 0559876543 | Message: Yo Kelvin. Mum sent me your nu... | Cost: GHS 0.05
+
+Total Notification Cost: GHS 0.10
+SMS is scheduled for 2027-01-05 09:00 to 0241234567
+Email is scheduled for 2027-01-05 09:00 to jay@j.edu
+SMS is scheduled for 2027-01-05 09:00 to 0559876543
+
+Response:
+[{
+	"resource": "/c:/.../dcit201-assignment1-java-22433427/q4-abstraction/NotificationTest.java",
+	"owner": "java4",
+	"code": "16777373",
+	"severity": 8,
+	"message": "Cannot instantiate the type Notification",
+	"source": "Java",
+	"startLineNumber": 8,
+	"startColumn": 41,
+	"endLineNumber": 8,
+	"endColumn": 53,
+	"modelVersionId": 220,
+	"origin": "extHost1"
+}]
+
+The error occurs because Notification is an abstract class. Abstract classes cannot be used to create objects directly. They are designed to act as parent classes for other classes.
+
+Notification also contains abstract methods such as getChannel(), isValidRecipient() and getCost(). Subclasses must provide implementations for these methods before their objects can be created.
+
+Notification is an abstract class because SMS, email and push notifications share common properties and behaviour. They all have a recipient, a message, getters and a send() method. The abstract class allows these shared features to be written once while requiring each subclass to implement its own channel, recipient validation and cost calculations.
+
+Schedulable is an interface because scheduling is a capability that some notification types support. It declares the schedule(String dateTime) method without providing the actual implementation. SmsNotification and EmailNotification implement this interface, while PushNotification does not because it is not required to support scheduling.
