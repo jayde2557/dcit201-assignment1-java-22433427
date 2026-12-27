@@ -11,18 +11,16 @@ public class PayrollTest {
                 new Intern("Kwame Owusu", "EMP004")
         };
 
-        System.out.println("EMPLOYEE DETAILS");
+        System.out.println("Employee Payroll Information");
 
         for (Employee employee : staff) {
             System.out.println(employee);
         }
 
-        System.out.println("\nTOTAL PAYROLL");
-
         System.out.printf("Total Payroll: GHS %.2f%n",
                 Payroll.totalPayroll(staff));
 
-        System.out.println("\nBONUS CALCULATIONS");
+        System.out.println("\nBonus Calculations");
 
         System.out.printf("10%% Bonus for Ama: GHS %.2f%n",
                 Payroll.calculateBonus(staff[0]));
@@ -30,7 +28,7 @@ public class PayrollTest {
         System.out.printf("15%% Bonus for Ama: GHS %.2f%n",
                 Payroll.calculateBonus(staff[0], 15));
 
-        System.out.println("\nEMPLOYEE DESCRIPTIONS");
+        System.out.println("\nEmployee Descriptions");
 
         for (Employee employee : staff) {
             Payroll.describe(employee);

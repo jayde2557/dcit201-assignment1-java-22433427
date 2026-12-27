@@ -21,3 +21,29 @@ Fare for 20 km: GHS 50.00
 
 Reg: GT-6789-24 | Capacity: 30 | Company: VIP Jeoun | Wi-Fi: true
 Fare for 20 km: GHS 120.00
+
+QUESTION THREE
+Expected Output;
+Employee Payroll Information
+Staff ID: EMP001 | Name: Ama Mensah | Role: Salaried | Pay: GHS 5000.00
+Staff ID: EMP002 | Name: Kojo Asare | Role: Hourly | Pay: GHS 4750.00
+Staff ID: EMP003 | Name: Akosua Boateng | Role: Commission | Pay: GHS 4000.00
+Staff ID: EMP004 | Name: Kwame Owusu | Role: Intern | Pay: GHS 1200.00
+Total Payroll: GHS 14950.00
+
+Bonus Calculations
+10% Bonus for Ama: GHS 500.00
+15% Bonus for Ama: GHS 750.00
+
+Employee Descriptions
+Ama Mensah is on a fixed amount.
+Kojo Asare worked 180.0 hours.
+Akosua Boateng made sales of GHS 20000.00.
+
+Compile-time polymorphism is demonstrated through method overloading in the `Payroll` class. The `calculateBonus()` method has two versions: one accepts an Employee object and calculates a 10% bonus, while the other accepts an Employee object and a percentage.
+
+Runtime polymorphism is demonstrated through method overriding. The `HourlyEmployee`, `CommissionEmployee`, and `Intern` classes override the `getRole()` method. The hourly and commission classes also override `calculatePay()`.
+
+Although the array is declared as `Employee[]`, it contains objects of different subclasses. Java determines the actual object type at runtime and executes the appropriate overridden methods.
+
+The `toString()` method calls `getRole()` and `calculatePay()`, allowing each employee to display their correct role and salary.
