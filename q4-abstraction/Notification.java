@@ -1,3 +1,4 @@
+//Jayden Baidoo | 22433427, Q4 - Abstraction
 public abstract class Notification {
     private final String message;
     private final String recipient;

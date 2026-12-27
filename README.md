@@ -8,6 +8,36 @@ There is no getPin() method because the PIN is private and confidential. Allowin
 
 If balance were public, anyone could modify it directly without making a deposit or following withdrawal rules. For example, someone could change their balance to GHS 10,000 without actually depositing money. This would compromise the security and accuracy of the wallet.
 
+Expected Output:
+Initial Deposits
+Valid deposit: true
+Invalid deposit: false
+
+Withdrawals
+Wrong PIN withdrawal: false
+Successful withdrawal: true
+
+Transfer
+Transfer to Kojo: true
+
+Additional Withdrawal Tests
+Withdrawal above balance: false
+Withdrawal above daily limit: false
+
+PIN Change
+Change PIN: true
+
+Invalid Phone Number Test
+Caught exception: Phone number must be 10 digits starting with 0.
+
+Final Wallet Details
+Ama Mensah (024****567): GHS 7000.00
+Kojo Asare (055****543): GHS 2000.00
+
+Transaction Counts
+Ama: 3
+Kojo: 1
+
 QUESTION TWO
 EXPECETD OUTPUT:
 Reg: GR-1234-24 | Capacity: 15 | Route: Accra-Kasoa
