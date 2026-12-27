@@ -93,20 +93,8 @@ Email is scheduled for 2027-01-05 09:00 to jay@j.edu
 SMS is scheduled for 2027-01-05 09:00 to 0559876543
 
 Response:
-[{
-	"resource": "/c:/.../dcit201-assignment1-java-22433427/q4-abstraction/NotificationTest.java",
-	"owner": "java4",
-	"code": "16777373",
-	"severity": 8,
-	"message": "Cannot instantiate the type Notification",
-	"source": "Java",
-	"startLineNumber": 8,
-	"startColumn": 41,
-	"endLineNumber": 8,
-	"endColumn": 53,
-	"modelVersionId": 220,
-	"origin": "extHost1"
-}]
+Notification is abstract; cannot be instantiated
+
 
 The error occurs because Notification is an abstract class. Abstract classes cannot be used to create objects directly. They are designed to act as parent classes for other classes.
 
