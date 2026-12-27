@@ -61,8 +61,12 @@ Trotro   Taxi   IntercityBus
                     |
                 VipBus
 
-Taxi.java:27: error: getRegistrationNumber() in Taxi cannot override `getRegistrationNumber()` in Vehicle
-In java, a final method cannot be overridden by its subclasses. The `getRegistrationNumber()`' method in Vehicle is declared as final.
+Taxi.java:27: error: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
+    public String getRegistrationNumber() {
+                  ^
+  overridden method is final
+1 error
+In java, a final method cannot be overridden by its subclasses. The `getRegistrationNumber()` method in Vehicle is declared as final.
 
 QUESTION THREE
 Expected Output;
@@ -98,7 +102,7 @@ Channel: SMS | Recipient: 0241234567 | Message: Payment of 3300 received from ..
 Channel: Email | Recipient: jay@j.edu | Message: Your registration has been suc... | Cost: GHS 0.00
 Channel: Push Notification | Recipient: tok_1234567890 | Message: You have a new notification fr... | Cost: GHS 0.00
 Failed: Invalid recipient for SMS.
-Channel: SMS | Recipient: 0559876543 | Message: Yo Kelvin. Mum sent me your nu... | Cost: GHS 0.05
+Channel: SMS | Recipient: 0559876543 | Message: Yo Kelvin. Mum sent me your nu... | Cost: GHS 0.10
 
 Total Notification Cost: GHS 0.15
 SMS is scheduled for 2027-01-05 09:00 to 0241234567
